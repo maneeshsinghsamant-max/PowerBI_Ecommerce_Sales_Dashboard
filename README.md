@@ -1,4 +1,4 @@
-# Ecommerce Sales Dashboard – Power BI Project
+# Ecommerce Sales Analysis Dashboard – Power BI Project
 
 ## Project Overview
 This Power BI dashboard analyzes **e‑commerce sales performance** across multiple dimensions — category, region, and shipping type.  
@@ -27,7 +27,7 @@ It provides a clear view of **Year‑to‑Date (YTD)** metrics, helping business
 - **Sales by Region & Shipping Type:** Pie charts showing distribution and efficiency.  
 
 ## Data Source
-- Excel dataset: `ecommerce_data.csv`
+- Dataset: `ecommerce_data.csv` , `us_state_long_lat_codes.csv`
 - Data cleaned and transformed in Power Query before visualization.  
 
 ## Tools Used
@@ -35,10 +35,8 @@ It provides a clear view of **Year‑to‑Date (YTD)** metrics, helping business
 - **Excel** for initial data preparation  
 - **DAX Measures** for calculating KPIs (YTD Sales, Profit Margin, YOY Growth)
 
-## Project Structure
-
 ## Dashboard Preview
-![Ecommerce Sales Dashboard](dashboard_screenshot.jpg)
+![PowerBI_Ecommerce Sales Dashboard](Dashboard.png)
 
 ## Insights
 - **Technology** category shows strong YTD Sales but lower YOY growth.  
